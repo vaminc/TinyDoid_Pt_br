@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Se você usar este projeto ou a tradução, cite o repositório e o Tinydroid."
+type: software
+title: "TinyDoid_Pt_br: tradução pt-BR da interface do Tinydroid 0.11.5"
+abstract: "Tradução não oficial de 359 textos da interface do Tinydroid 0.11.5 para português do Brasil, com script reproduzível de aplicação do patch."
+authors:
+  - name: "vaminc"
+    alias: "vaminc"
+    website: "https://github.com/vaminc"
+version: "1.0.0"
+date-released: 2027-01-01
+license: "GPL-3.0-only"
+repository-code: "https://github.com/vaminc/TinyDoid_Pt_br"
+url: "https://github.com/vaminc/TinyDoid_Pt_br"
+keywords:
+  - tinydroid
+  - pt-BR
+  - português do Brasil
+  - localização
+  - tradução
+  - Android
+  - Windows
+references:
+  - type: software
+    title: "Tinydroid"
+    abstract: "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process without a virtual machine, on Windows, Linux and in the browser."
+    authors:
+      - name: "The Tinydroid Authors"
+        alias: "zhinea"
+        website: "https://github.com/zhinea"
+    version: "0.11.5"
+    date-released: 2026-12-29
+    license: "PolyForm-Noncommercial-1.0.0"
+    url: "https://github.com/zhinea/tinydroid"
+    repository-code: "https://github.com/zhinea/tinydroid"
+    notes: "Projeto upstream. Este repositório contém apenas uma tradução local e não redistribui o Tinydroid."

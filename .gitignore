@@ -1,0 +1,18 @@
+# Executaveis e arquivos do Tinydroid (nunca versionar)
+*.exe
+*.apk
+*.apks
+*.xapk
+*.apkm
+*.zip
+storage/
+image/
+backups/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+Thumbs.db
+.DS_Store
